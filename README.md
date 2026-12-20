@@ -1,4 +1,3 @@
-[간이역대기실_README.md](https://github.com/user-attachments/files/36607514/_README.md)
 # 🚉 간이역 대기실 — Backend
 
 > 합격 발표, 답장처럼 **내가 어떻게 할 수 없는 기다림**을 혼자 견디지 않도록.
